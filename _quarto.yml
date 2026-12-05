@@ -1,0 +1,16 @@
+project:
+  type: website
+
+website:
+  title: "国之脊梁 · 科学家关系网络"
+  description: "书籍《国之脊梁》中科学家之间的关系网络"
+  page-footer:
+    left: "基于公开资料整理 · 可按需增删节点与关系"
+
+format:
+  html:
+    theme: cosmo
+    page-layout: full
+    toc: false
+    resources:
+      - js
